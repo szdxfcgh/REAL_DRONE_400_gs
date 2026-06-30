@@ -1,0 +1,1 @@
+rosbag record /Odom_high_freq /position_cmd 

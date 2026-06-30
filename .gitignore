@@ -1,0 +1,46 @@
+# Build artifacts
+build/
+devel/
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.dylib
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+
+# ROS / Catkin
+logs/
+*.log
+*.launch~
+
+# Archives (large derived files)
+REAL_DRONE_400/src/reallab.zip
+*.tar.gz
+*.tar.bz2
+*.rar
+
+# CAD backups
+*.step.bk
+*.STEP.bk
+
+# Claude Code internal
+.agents/
+.codex/
+
+# OS files
+.DS_Store
+Thumbs.db

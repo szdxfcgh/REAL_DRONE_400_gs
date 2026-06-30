@@ -1,0 +1,3 @@
+<launch>
+    <node pkg="graph" type="graph.py" name="modom_serial_node" output="screen" />
+</launch>
